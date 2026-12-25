@@ -1,0 +1,20 @@
+SCREENSHOT EVIDENCE CHECKLIST
+
+Capture genuine screenshots; do not use mockups or recreated chat images.
+
+[ ] ChatGPT – Question 1 prompt and complete answer
+[ ] Gemini – Question 1 prompt and complete answer
+[ ] Claude – Question 1 prompt and complete answer
+[ ] ChatGPT – Question 2 prompt and complete answer
+[ ] Gemini – Question 2 prompt and complete answer
+[ ] Claude – Question 2 prompt and complete answer
+[ ] ChatGPT – Question 3 prompt and complete answer
+[ ] Gemini – Question 3 prompt and complete answer
+[ ] Claude – Question 3 prompt and complete answer
+
+Suggested filenames:
+Q1_ChatGPT.png, Q1_Gemini.png, Q1_Claude.png
+Q2_ChatGPT.png, Q2_Gemini.png, Q2_Claude.png
+Q3_ChatGPT.png, Q3_Gemini.png, Q3_Claude.png
+
+Each screenshot should show the AI tool identity, exact prompt, and enough of the complete response to evaluate it. Avoid exposing personal account details. After capture, paste the full text responses into AI_Question_Comparison.xlsx and update the report's comparison section.
